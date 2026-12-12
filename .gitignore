@@ -14,10 +14,6 @@ coverage/
 tmp/
 uploads/
 data/
-.cursor/
-.superpowers/
-AGENTS.md
-PROMPT-EVOLUCAO.md
 backups/
 *.tsbuildinfo
 .demo-access-code
